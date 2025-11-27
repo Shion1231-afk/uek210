@@ -1,0 +1,11 @@
+apiVersion: image.openshift.io/v1
+kind: ImageStream
+metadata:
+  name: html-openshift-app
+  namespace: 254500-shion
+spec: 
+  tags:
+    - name: latest
+      from: 
+        kind: DockerImage
+        name: ghcr.io/shion1231-afk/uek210/html-openshift-app:v1
